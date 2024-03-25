@@ -13,7 +13,7 @@ Welcome to the Azure Function with ClamAV in Kubernetes project! This guide prov
 [Start your journey by understanding the prerequisites necessary for this deployment.](#Prerequisites)
 come to the AzureFunctionClamavKubernetes wiki!
 
-# Badge Overview
+---
 # Badge Overview
 
 In our project, we use various badges to signify the status and achievements of our deployment. Here's what each badge represents:
@@ -27,17 +27,6 @@ In our project, we use various badges to signify the status and achievements of 
 - **Docker CI**: Represents the status of our Docker image builds via GitHub Actions. [View CI Status](https://github.com/theslash84/AzureFunctionClamavKubernetes/actions/workflows/GHCR-Docker.yml)
 
 These badges provide a quick overview of our project's current status and achievements.
-# Prerequisites
-
-Before starting with the deployment, ensure you have the following prerequisites installed and set up:
-
-- **Docker**: Essential for containerizing the Azure Function and ClamAV. [Install Docker](https://docs.docker.com/get-docker/)
-- **Kubernetes (Minikube)**: Provides a local Kubernetes cluster environment. Ideal for development and testing. [Install Minikube](https://minikube.sigs.k8s.io/docs/start/)
-- **kubectl**: The command-line tool for Kubernetes. Allows you to run commands against Kubernetes clusters. [Install kubectl](https://kubernetes.io/docs/tasks/tools/)
-- **Azure CLI**: Enables managing Azure resources directly from the command line. [Install Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli)
-- **Git**: Version control system for tracking changes in your code. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-
-Please ensure all these tools are installed and properly configured before proceeding with the deployment.
 
 # Prerequisites
 
@@ -51,6 +40,7 @@ Before starting with the deployment, ensure you have the following prerequisites
 
 Please ensure all these tools are installed and properly configured before proceeding with the deployment.
 
+---
 # Project Structure
 
 Understanding the project structure is crucial for navigating and modifying the deployment. Here's an overview of the directory layout:
@@ -73,7 +63,7 @@ AzureFunctionClamAVKubernetes/
 
 
 Each directory and file plays a specific role in the setup and deployment of our Azure Function and ClamAV within Kubernetes. Understanding this structure will aid in effectively navigating and customizing the deployment.
-
+---
 # Deployment Guide
 Given the length and complexity of the deployment steps, this guide should be broken down into several sub
 
